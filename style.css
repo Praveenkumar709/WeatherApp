@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    display: flex;
+    justify-content: center;
+}
+
+.app {
+    width: 360px;
+    background: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+}
+
+.search input {
+    flex: 1;
+    padding: 8px;
+}
+
+.search button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.big-icon {
+    font-size: 60px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.hourly, .daily {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.hourly-item, .daily-item {
+    background: #f1f1f1;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 70px;
+}
+
+.temp-max {
+    font-weight: bold;
+}
+.temp-min {
+    color: gray;
+}
